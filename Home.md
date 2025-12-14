@@ -9,10 +9,10 @@ Welcome to the documentation for the `Community Translations for GoldSrc` projec
 Here you will find information about fonts, tools used, and how to translate.
 
 ## How to translate the project
-- **[Introduction](Introduction.md)**
-  - [How to navigate the repository](Navigate.md)
-  - [Programs used](Programs.md)
-  - [Fonts used](Fonts.md)
-  - [How to translate](Translate.md)
-  - [Modifying the game](Modify.md)
-  - [Submitting the translation to the project](Submit.md)
+- **[Introduction](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Introduction)**
+  - [How to navigate the repository](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/How-to-Navigate-the-Repository)
+  - [Programs used](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Programs-Used)
+  - Fonts used
+  - [How to translate](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/How-to-Translate)
+  - [Modifying the game](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Modifying-the-Game)
+  - [Submitting the translation to the project](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Submitting-a-Translation-to-the-Project)
