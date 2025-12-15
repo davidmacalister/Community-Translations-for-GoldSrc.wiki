@@ -2,7 +2,7 @@
 
 ![Title](https://github.com/source-br/Community-Translations-for-GoldSrc/raw/main/Docs/img/logos/title.png)
 
-# Documentation
+##
 
 Welcome to the documentation for the `Community Translations for GoldSrc` project.
 
