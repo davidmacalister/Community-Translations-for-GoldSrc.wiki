@@ -16,3 +16,13 @@ Here you will find information about fonts, tools used, and how to translate.
   - [How to translate](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/How-to-Translate)
   - [Modifying the game](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Modifying-the-Game)
   - [Submitting the translation to the project](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Submitting-a-Translation-to-the-Project)
+
+##
+
+<div align="center">
+
+**Documentation**
+
+[← Home](https://github.com/source-br/Community-Translations-for-GoldSrc) &nbsp;|&nbsp; [Introduction →](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Introduction)
+
+</div>
