@@ -105,3 +105,13 @@ The projects are composed of:
 - [`.bsp`](https://developer.valvesoftware.com/wiki/BSP_(GoldSrc)) — Maps, which may also contain internal textures
 - [`.wav`](https://developer.valvesoftware.com/wiki/WAV) — Audios, which contain the game's voice lines
 - `.txt` — Interface and titles texts.
+
+##
+
+<div align="center">
+
+**Documentation**
+
+[← Documentation](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki) &nbsp;|&nbsp; [How to navigate the repository →](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/How-to-Navigate-the-Repository)
+
+</div>
