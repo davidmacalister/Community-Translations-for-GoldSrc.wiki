@@ -37,3 +37,13 @@ Valve most of the time uses Microsoft fonts. So, we have to consider the fonts t
 | Arial Black | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortrees-Classic/refs/heads/main/Original/wad/tfc/sign_redbase.bmp) |
 | Tahoma | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortrees-Classic/refs/heads/main/Original/wad/tfc/rock_sign3.bmp) |
 </details>
+
+##
+
+<div align="center">
+
+**Documentation**
+
+[← Programs Used](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Programs-Used) &nbsp;|&nbsp; [How to Translate →](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/How-to-Translate)
+
+</div>
