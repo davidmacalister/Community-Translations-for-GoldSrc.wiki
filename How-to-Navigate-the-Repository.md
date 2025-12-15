@@ -128,3 +128,13 @@ PT-BR/
 │       ├── halflife/
 │       └── spraypaint/
 ```
+
+##
+
+<div align="center">
+
+**Documentation**
+
+[← Introduction](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Introduction) &nbsp;|&nbsp; [Programs used →](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Programs-Used)
+
+</div>
