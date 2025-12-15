@@ -1,11 +1,11 @@
+Here we have all the textures that have been translated, apart from having the comparison between the textures, transcriptions and annotations about the quality of the adaptations.
+
 <details>
   <summary><h2>Half-Life</h2></summary>
 
 <details>
   <summary><b>🇧🇷 PT-BR<b></summary>
   
-Here we have all the textures that have been translated to Brazilian Portuguese, apart from having the comparison between the textures, transcriptions and annotations about the quality of the adaptations.
-
 ## rocket_frenzy.bsp (✅ Revised)
 | Texture | Original | Translation | Details |
 | ------- | -------- | -------- | -------- |
@@ -906,7 +906,7 @@ sign77 | UNIT 1 POWER | UNIDADE 1 DE ENERGIA | 🗨️ Raw translation |
 | xcrate11c | EXPLOSIVES | EXPLOSIVOS | 🗨️ Raw translation |
 | | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life/refs/heads/main/Original/wad/halflife/xcrate11c.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life/refs/heads/main/PT-BR/Tradu%C3%A7%C3%A3o/wad/halflife/xcrate11c.bmp) | ℹ️ Rasterized<br>✅ Perfect |
 
-## spraypaint.wad
+## spraypaint.wad (✅ Revised)
 | Texture | Original | Translation | Details |
 | ------- | -------- | -------- | -------- |
 | ANDRE | ANDRE<br>THE<br>GIANT<br>HAS<br>A<br>POSSE | ANDRE<br>O<br>GIGANTE<br>TEM<br>UMA<br>TURMA | 🗨️ Raw translation |
@@ -914,3 +914,18 @@ sign77 | UNIT 1 POWER | UNIDADE 1 DE ENERGIA | 🗨️ Raw translation |
 | PLDECAL | HI! | OI! | 🗨️ Raw translation |
 | | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life/refs/heads/main/Original/wad/spraypaint/PLDECAL.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life/refs/heads/main/PT-BR/Tradu%C3%A7%C3%A3o/wad/spraypaint/PLDECAL.bmp) | ℹ️ Rasterized<br>✅ Perfect |
 </details>
+</details>
+
+<details>
+  <summary><h2>Ricochet</h2></summary>
+
+<details>
+  <summary><b>🇧🇷 PT-BR<b></summary>
+  
+## cached.wad (✅ Revised)
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| LOADING400 | LOADING | CARREGANDO | 🗨️ Raw translation |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Ricochet/refs/heads/main/Original/wad/cached/LOADING400.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Ricochet/refs/heads/main/PT-BR/Translation/wad/cached/LOADING400.bmp) | ℹ️ Editable<br>✅ Perfect |
+| LOADING640 | LOADING | CARREGANDO | 🗨️ Raw translation |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Ricochet/refs/heads/main/Original/wad/cached/LOADING640.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Ricochet/refs/heads/main/PT-BR/Translation/wad/cached/LOADING640.bmp) | ℹ️ Editable<br>✅ Perfect |
