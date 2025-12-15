@@ -41,3 +41,13 @@ To add your alphabet, you need to edit `conchars.txt` and `creditsfont.txt` resp
 
 > [!NOTE]
 > This is no longer necessary for the Steam version; the Steam version fonts are TrueType. This is only necessary for it to work in mods or engines without TrueType support, such as Xash3D in its current state.
+
+##
+
+<div align="center">
+
+**Documentation**
+
+[← How to Translate](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/How-to-Translate) &nbsp;|&nbsp; [Submitting the translation to the project →](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Submitting-a-Translation-to-the-Project)
+
+</div>
