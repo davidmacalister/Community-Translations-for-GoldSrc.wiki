@@ -86,3 +86,13 @@ Now that you have translated the PSD textures into your language, it is time to 
 </details>
 
 Now that you have translated and applied the changes to the BMPs, you can apply the translation in the game.
+
+##
+
+<div align="center">
+
+**Documentation**
+
+[← Fonts Used](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Fonts-Used) &nbsp;|&nbsp; [Modifying the game →](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Modifying-the-Game)
+
+</div>
