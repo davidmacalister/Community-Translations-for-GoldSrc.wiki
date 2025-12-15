@@ -1,5 +1,3 @@
-![Title](https://github.com/source-br/Community-Translations-for-GoldSrc/raw/main/Docs/img/logos/logo.png)
-
 ## How to translate the project
 - **[Introduction](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Introduction)**
   - [How to navigate the repository](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/How-to-Navigate-the-Repository)
