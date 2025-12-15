@@ -128,6 +128,7 @@ PT-BR/
 │       ├── halflife/
 │       └── spraypaint/
 ```
+</details>
 
 ##
 
