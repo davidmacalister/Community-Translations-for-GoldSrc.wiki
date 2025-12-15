@@ -1,6 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&pause=1000&color=ffaa01&center=true&vCenter=true&repeat=true&width=1000&lines=Community+Translations+for)](https://git.io/typing-svg)
-
-![Title](https://github.com/source-br/Community-Translations-for-GoldSrc/raw/main/Docs/img/logos/title.png)
+![Title](https://github.com/source-br/Community-Translations-for-GoldSrc/raw/main/Docs/img/logos/logo.png)
 
 ## How to translate the project
 - **[Introduction](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Introduction)**
