@@ -19,3 +19,13 @@ Script: Fix, add feature, fix bugs, clean code etc...
 
 Before we add your translation to the project, it will be reviewed and tested to ensure its quality.
 If you wish to speak directly with the team, please contact us via Discord.
+
+##
+
+<div align="center">
+
+**Documentation**
+
+[← Modifying the game](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Modifying-the-Game)  |  [Back to Documentation →](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki)
+
+</div>
