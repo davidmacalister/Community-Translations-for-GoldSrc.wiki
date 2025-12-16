@@ -17,6 +17,7 @@ Here you will find information about fonts, tools used, and how to translate.
 - [Modifying the game](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Modifying-the-Game)
 - [Submitting the translation to the project](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Submitting-a-Translation-to-the-Project)
 ## Translation
+- [About the Translations](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/About-the-Translations)
 - [Translation of the Textures](https://github.com/source-br/Community-Translations-for-GoldSrc/wiki/Translation-of-the-Textures)
 
 ##
