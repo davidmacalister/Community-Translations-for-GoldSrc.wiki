@@ -26,7 +26,7 @@ Valve most of the time uses Microsoft fonts. So, we have to consider the fonts t
 
 | Font | Example |
 | ---- | ------- |
-| Seeds | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Ricochet/refs/heads/main/Original/cached/LOADING640.bmp) |
+| Seeds | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Ricochet/refs/heads/main/Original/wad/cached/LOADING640.bmp) |
 </details>
 
 <details>
