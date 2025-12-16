@@ -7,7 +7,7 @@
 The Portuguese translation comes from the union between Source BR and Mesa Preta Dubs.
 
 ## Progress
-| Language | Texts | Textures | Voice Acting | Interface |
+| Language | Texts | Textures | Dubbing | Interface |
 | ------ | ------ | -------- | -------- | --------- |
 | Portuguese | ✅ 100% | ✅ 100% | ✅ 100% | ✅ 100% |
 
@@ -34,7 +34,7 @@ The Portuguese translation comes from the union between Source BR and Mesa Preta
 
 <span style="color:#ff2ffd">**Missing Textures**</span> – Revision
 
-## Mesa Preta Dubs: (Voice Acting)
+## Mesa Preta Dubs: (Dubbing)
 
 ### Brazilian Version:
 
