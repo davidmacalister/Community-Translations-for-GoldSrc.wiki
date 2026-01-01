@@ -917,6 +917,256 @@ sign77 | UNIT 1 POWER | UNIDADE 1 DE ENERGIA | 🗨️ Raw translation |
 </details>
 
 <details>
+  <summary><h2>Team Fortress Classic</h2></summary>
+
+<details>
+  <summary><b>🇧🇷 PT-BR<b></summary>
+
+## sprites
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| tfchud05 | FIRST AID | PRIMEIROS SOCORROS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/spr/sprites/tfchud05.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/spr/sprites/tfchud05.bmp) |  |
+| tfchud06 | FIRST AID | PRIMEIROS SOCORROS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/spr/sprites/tfchud06.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/spr/sprites/tfchud06.bmp) |  |
+
+## cached.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| LOADING400 | LOADING | CARREGANDO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/cached/LOADING400.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/cached/LOADING400.bmp) |  |
+| LOADING640 | LOADING | CARREGANDO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/cached/LOADING640.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/cached/LOADING640.bmp) |  |
+
+## ravelin.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| rav_sgn1 | NO ENTRY | NÃO ENTRE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/ravelin/rav_sgn1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/ravelin/rav_sgn1.bmp) |  |
+
+## tfc.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| +0_closed | CLOSED | FECHADO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/+0_closed.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/+0_closed.bmp) |  |
+| +0_open | OPEN | ABERTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/+0_open.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/+0_open.bmp) |  |
+| +a_closed | CLOSED | FECHADO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/+a_closed.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/+a_closed.bmp) |  |
+| +a_open | OPEN | ABERTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/+a_open.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/+a_open.bmp) |  |
+| ad_tf2 | There is no "I" in<br>TEAM FORTRESS 2<br>BROTHERHOOD OF ARMS | Não existe "eu" em...<br>TEAM FORTRESS 2<br>BROTHERHOOD OF ARMS |  |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/ad_tf2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/ad_tf2.bmp) |  |
+| b_blastdoors | CAUTION<br>BLAST DANGER | CUIDADO<br>RISCO DE EXPLOSÃO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/b_blastdoors.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/b_blastdoors.bmp) |  |
+| dustbowl1 | GRENADES | GRANADAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/dustbowl1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/dustbowl1.bmp) |  |
+| dustbowl2 | TIME REMAINING | TEMPO RESTANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/dustbowl2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/dustbowl2.bmp) |  |
+| pgtowersign | GENERATOR<br>CONTROL<br>TOWER | TORRE DE<br>CONTROLE<br>DO GERADOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/pgtowersign.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/pgtowersign.bmp) |  |
+| radsign | CAUTION<br>HIGH<br>RADIATION<br>AREA | CUIDADO<br>ÁREA DE<br>ALTA<br>RADIAÇÃO | 🗨️ Raw translation | |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/radsign.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/radsign.bmp) |  |
+| rock_sign1 | WARDEN'S<br>OFFICE | ESCRITÓRIO<br>DO DIRETOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/rock_sign1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/rock_sign1.bmp) |  |
+| rock_sign2 | LIBRARY | BIBLIOTECA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/rock_sign2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/rock_sign2.bmp) |  |
+| rock_sign3 | CELL BLOCK<br>"A" | CELAS DO<br>BLOCO "A" | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/rock_sign3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/rock_sign3.bmp) |  |
+| rock_sign4 | CELL BLOCK<br>"B" | CELAS DO<br>BLOCO "B" | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/rock_sign4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/rock_sign4.bmp) |  |
+| rock_sign5 | POWER<br>GENERATOR | GERADOR<br>DE ENERGIA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/rock_sign5.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/rock_sign5.bmp) |  |
+| rock_sign6 | GAS<br>CHAMBER | CÂMARA<br>DE GÁS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/rock_sign6.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/rock_sign6.bmp) |  |
+| rock_sign7 | YARD | PÁTIO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/rock_sign7.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/rock_sign7.bmp) |  |
+| rock_sign8 | SHOWER<br>ROOM | BANHEIRO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/rock_sign8.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/rock_sign8.bmp) |  |
+| s_alleyway | ALLEYWAY | BECO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_alleyway.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_alleyway.bmp) |  |
+| s_b_doo1 | BLUE<br>SECURITY<br>DOOR<br>1 | PORTÃO DE<br>SEGURANÇA<br>AZUL<br>1 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_b_doo1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_b_doo1.bmp) |  |
+| s_b_doo2 | BLUE<br>SECURITY<br>DOOR<br>2 | PORTÃO DE<br>SEGURANÇA<br>AZUL<br>2 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_b_doo2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_b_doo2.bmp) |  |
+| s_b_quarters | BLUE LIVING<br>QUARTERS | ALOJAMENTO<br>AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_b_quarters.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_b_quarters.bmp) |  |
+| s_b_securitycon | BLUE<br>SECURITY<br>CONTROL | CONTROLE DE<br>SEGURANÇA<br>AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_b_securitycon.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_b_securitycon.bmp) |  |
+| s_elevator | ELEVATOR | ELEVADOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_elevator.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_elevator.bmp) |  |
+| s_keycard_b | BLUE<br>KEY CARD | CARTÃO<br>AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_keycard_b.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_keycard_b.bmp) |  |
+| s_keycard_g | GREEN<br>KEY CARD | CARTÃO<br>VERDE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_keycard_g.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_keycard_g.bmp) |  |
+| s_keycard_r | RED<br>KEY CARD | CARTÃO<br>VERMELHO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_keycard_r.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_keycard_r.bmp) |  |
+| s_r_doo1 | RED<br>SECURITY<br>DOOR<br>1 | PORTÃO DE<br>SEGURANÇA<br>VERMELHO<br>1 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_r_doo1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_r_doo1.bmp) |  |
+| s_r_doo2 | RED<br>SECURITY<br>DOOR<br>2 | PORTÃO DE<br>SEGURANÇA<br>VERMELHO<br>2 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_r_doo2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_r_doo2.bmp) |  |
+| s_r_quarters | RED LIVING<br>QUARTERS | ALOJAMENTO<br>VERMELHO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_r_quarters.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_r_quarters.bmp) |  |
+| s_r_securitycon | RED<br>SECURITY<br>DOOR | CONTROLE DE<br>SEGURANÇA<br>VERMELHO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_r_securitycon.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_r_securitycon.bmp) |  |
+| s_stairs | STAIRS | ESCADAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_stairs.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_stairs.bmp) |  |
+| s_storagearea1 | STORAGE<br>AREA 1 | ARMAZÉM<br>ÁREA 1 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_storagearea1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_storagearea1.bmp) |  |
+| s_storagearea2 | STORAGE<br>AREA 2 | ARMAZÉM<br>ÁREA 2 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_storagearea2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_storagearea2.bmp) |  |
+| s_street | STREET | RUA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_street.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_street.bmp) |  |
+| s_streetaccess | STREET<br>ACCESS | ACESSO<br>À RUA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/s_streetaccess.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/s_streetaccess.bmp) |  |
+| sign_base | BASEMENT | PORÃO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_base.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_base.bmp) |  |
+| sign_bat | BATTLEMENTS | BARREIRAS | DPS |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_bat.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_bat.bmp) |  |
+| sign_bluebase | BLUE<br>BASE | BASE<br>AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_bluebase.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_bluebase.bmp) |  |
+| sign_bluecap | CAPTURE<br>POINT | PONTO DE<br>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_bluecap.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_bluecap.bmp) |  |
+| sign_capt | CAPTURE<br>POINT | PONTO DE<br>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_capt.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_capt.bmp) |  |
+| sign_cmd1 | COMMAND<br>POINT<br>1 | PONTO DE<br>COMANDO<br>1 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cmd1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cmd1.bmp) |  |
+| sign_cmd2 | COMMAND<br>POINT<br>2 | PONTO DE<br>COMANDO<br>2 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cmd2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cmd2.bmp) |  |
+| sign_cmd3 | COMMAND<br>POINT<br>3 | PONTO DE<br>COMANDO<br>3 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cmd3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cmd3.bmp) |  |
+| sign_cmd4 | COMMAND<br>POINT<br>4 | PONTO DE<br>COMANDO<br>4 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cmd4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cmd4.bmp) |  |
+| sign_cmd5 | COMMAND<br>POINT<br>5 | PONTO DE<br>COMANDO<br>5 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cmd5.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cmd5.bmp) |  |
+| sign_cmd6 | COMMAND<br>POINT<br>6 | PONTO DE<br>COMANDO<br>6 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cmd6.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cmd6.bmp) |  |
+| sign_cmd7 | COMMAND<br>POINT<br>7 | PONTO DE<br>COMANDO<br>7 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cmd7.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cmd7.bmp) |  |
+| sign_cmd8 | COMMAND<br>POINT<br>8 | PONTO DE<br>COMANDO<br>8 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cmd8.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cmd8.bmp) |  |
+| sign_cont | COMMAND<br>POINT<br>9 | PONTO DE<br>COMANDO<br>9 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_cont.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_cont.bmp) |  |
+| sign_elev | ELEVATOR | ELEVADOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_elev.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_elev.bmp) |  |
+| sign_ent | ENTRY | ENTRADA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_ent.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_ent.bmp) |  |
+| sign_flag | FLAG | BANDEIRA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_flag.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_flag.bmp) |  |
+| sign_flag2 | FLAG<br>ROOM | SALA DA<br>BANDEIRA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_flag2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_flag2.bmp) |  |
+| sign_help | HELP | SOCORROS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_help.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_help.bmp) |  |
+| sign_low | LOWER<br>LEVEL | ANDAR<br>INFERIOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_low.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_low.bmp) |  |
+| sign_ramp1 | RAMP<br>ACCESS | ACESSO<br>A RAMPA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_ramp1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_ramp1.bmp) |  |
+| sign_ramp2 | RAMP TO<br>BASEMENT | RAMPA PARA<br>O PORÃO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_ramp2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_ramp2.bmp) |  |
+| sign_redbase | RED<br>BASE | BASE<br>VERMELHA | 🗨️ Raw translation | |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_redbase.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_redbase.bmp) |
+| sign_redcap | CAPTURE<br>POINT | PONTO DE<br>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_redcap.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_redcap.bmp) |  |
+| sign_resup1 | RESUPPLY | REABASTECIMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_resup1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_resup1.bmp) |  |
+| sign_snipe | SNIPER TOWER | TORRE DO SNIPER |  |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_snipe.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_snipe.bmp) |  |
+| sign_team1 | BLUE<br>TEAM | TIME<br>AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_team1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_team1.bmp) |  |
+| sign_team2 | RED<br>TEAM | TIME<br>VERMELHO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_team2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_team2.bmp) |  |
+| sign_up | UPPER<br>LEVEL | ANDAR<br>SUPERIOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_up.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_up.bmp) |  |
+| sign_water1 | WATER<br>ACCESS | ACESSO<br>À ÁGUA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/sign_water1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/sign_water1.bmp) |  |
+| war_bluedoor | BLUE TEAM<br>ONLY | SOMENTE<br>TIME AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/war_bluedoor.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/war_bluedoor.bmp) |  |
+| war_reddoor | RED TEAM<br>ONLY | SOMENTE<br>TIME<br>VERMELHO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/war_reddoor.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/war_reddoor.bmp) |  |
+| warpath_score | CAPTURE POINTS<br>1 2 3 4 5 | PONTOS DE CAPTURA<br>1 2 3 4 5 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc/warpath_score.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc/warpath_score.bmp) |  |
+
+## tfc2
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| +0ital_cap | CAPTURE POINT<br>1 2 3 4 | PONTO DE CAPTURA<br>1 2 3 4 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/+0ital_cap.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/+0ital_cap.bmp) |  |
+| +aital_cap | CAPTURE POINT<br>1 2 3 4 | PONTO DE CAPTURA<br>1 2 3 4 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/+aital_cap.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/+aital_cap.bmp) |  |
+| in_door8 | CAUTION | CUIDADO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/in_door8.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/in_door8.bmp) |  |
+| in_door9 | CAUTION | CUIDADO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/in_door9.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/in_door9.bmp) |  |
+| sign_bluebat1 | BATTLEMENTS | BARREIRAS |  |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_bluebat1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_bluebat1.bmp) |  |
+| sign_bluebat2 | BATTLEMENTS | BARREIRAS |  |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_bluebat2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_bluebat2.bmp) |  |
+| sign_bluecap1 | CAPTURE<BR>POINT | PONTO DE<BR>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_bluecap1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_bluecap1.bmp) |  |
+| sign_bluecap2 | CAPTURE<BR>POINT | PONTO DE<BR>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_bluecap2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_bluecap2.bmp) |  |
+| sign_blueflag1 | FLAGS | BANDEIRAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_blueflag1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_blueflag1.bmp) |  |
+| sign_blueflag2 | FLAGS | BANDEIRAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_blueflag2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_blueflag2.bmp) |  |
+| sign_blueleft1 | BLUE TEAM | TIME AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_blueleft1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_blueleft1.bmp) |  |
+| sign_blueleft2 | BLUE BASE | BASE AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_blueleft2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_blueleft2.bmp) |  |
+| sign_blueright1 | BLUE TEAM | TIME AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_blueright1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_blueright1.bmp) |  |
+| sign_blueright2 | BLUE BASE | BASE AZUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_blueright2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_blueright2.bmp) |  |
+| sign_bluesup1 | RESUPPLY | REABASTECIMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_bluesup1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_bluesup1.bmp) |  |
+| sign_bluesup2 | RESUPPLY | REABASTECIMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_bluesup2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_bluesup2.bmp) |  |
+| sign_cap1 | CAPTURE<BR>POINT | PONTO DE<BR>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_cap1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_cap1.bmp) |  |
+| sign_cap2 | CAPTURE<BR>POINT | PONTO DE<BR>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_cap2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_cap2.bmp) |  |
+| sign_cap3 | CAPTURE<BR>POINT | PONTO DE<BR>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_cap3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_cap3.bmp) |  |
+| sign_flagroom1 | FLAG ROOM | SALA DA BANDEIRA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_flagroom1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_flagroom1.bmp) |  |
+| sign_flagroom2 | FLAG ROOM | SALA DA BANDEIRA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_flagroom2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_flagroom2.bmp) |  |
+| sign_flags1 | FLAGS | BANDEIRAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_flags1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_flags1.bmp) |  |
+| sign_flags2 | FLAGS | BANDEIRAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_flags2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_flags2.bmp) |  |
+| sign_flags3 | FLAGS | BANDEIRAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_flags3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_flags3.bmp) |  |
+| sign_grens | GRENADES | GRANADAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_grens.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_grens.bmp) |  |
+| sign_redbat1 | BATTLEMENTS | BARREIRAS |  |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redbat1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redbat1.bmp) |  |
+| sign_redbat2 | BATTLEMENTS | BARREIRAS |  |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redbat2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redbat2.bmp) |  |
+| sign_redcap1 | CAPTURE<BR>POINT | PONTO DE<BR>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redcap1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redcap1.bmp) |  |
+| sign_redcap2 | CAPTURE<BR>POINT | PONTO DE<BR>CAPTURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redcap2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redcap2.bmp) |  |
+| sign_redflag1 | FLAGS | BANDEIRAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redflag1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redflag1.bmp) |  |
+| sign_redflag2 | FLAGS | BANDEIRAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redflag2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redflag2.bmp) |  |
+| sign_redleft1 | RED TEAM | TIME VERMELHO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redleft1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redleft1.bmp) |  |
+| sign_redleft2 | RED BASE | BASE VERMELHA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redleft2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redleft2.bmp) |  |
+| sign_redright1 | RED TEAM | TIME VERMELHO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redright1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redright1.bmp) |  |
+| sign_redright2 | RED BASE | BASE VERMELHA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redright2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redright2.bmp) |  |
+| sign_redsup1 | RESUPPLY | REABASTECIMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redsup1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redsup1.bmp) |  |
+| sign_redsup2 | RESUPPLY | REABASTECIMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/Original/wad/tfc2/sign_redsup2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Team-Fortress-Classic/refs/heads/main/PT-BR/Translation/wad/tfc2/sign_redsup2.bmp) |  |
+</details>
+</details>
+
+<details>
   <summary><h2>Deathmatch Classic</h2></summary>
 
 <details>
