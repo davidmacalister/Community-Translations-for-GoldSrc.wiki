@@ -36,7 +36,7 @@ git submodule update --init --recursive
 To download a specific submodule, use the command below (inside the repository folder):
 
 ```
-git submodule update --init \<submodule name\>
+git submodule update --init "submodule name"
 ```
 
 for example `valve`:
