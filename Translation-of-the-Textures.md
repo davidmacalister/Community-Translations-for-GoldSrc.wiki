@@ -917,6 +917,356 @@ sign77 | UNIT 1 POWER | UNIDADE 1 DE ENERGIA | 🗨️ Raw translation |
 </details>
 
 <details>
+  <summary><h2>Half-Life: Opposing Force</h2></summary>
+
+<details>
+  <summary><b>🇧🇷 PT-BR<b></summary>
+
+
+</details>
+</details>
+
+<details>
+  <summary><h2>Half-Life: Blue Shift</h2></summary>
+
+<details>
+  <summary><b>🇧🇷 PT-BR<b></summary>
+
+## models
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| APCHE_Side3 | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/APCHE_Side3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/APCHE_Side3.bmp) |  |
+| APCHE_Side4 | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/APCHE_Side4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/APCHE_Side4.bmp) |  |
+| Barney_vest(FB) | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/Barney_vest(FB).bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/Barney_vest(FB).bmp) |  |
+| BX_Back_Top1 | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/BX_Back_Top1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/BX_Back_Top1.bmp) |  |
+| BX_Back_Top1-holo | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/BX_Back_Top1-holo.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/BX_Back_Top1-holo.bmp) |  |
+| expl | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/expl.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/expl.bmp) |  |
+| itemtop | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/itemtop.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/itemtop.bmp) |  |
+| MT_Side1 | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/MT_Side1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/MT_Side1.bmp) |  |
+| MT_Side2 | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/MT_Side2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/MT_Side2.bmp) |  |
+| MT_Top1 | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/MT_Top1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/MT_Top1.bmp) |  |
+| otis | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/otis.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/otis.bmp) |  |
+| W_GAUSS_AMMO | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models/W_GAUSS_AMMO.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models/W_GAUSS_AMMO.bmp) |  |
+
+## models_hd
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| barney_body | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/barney_body.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/barney_body.bmp) |  |
+| barney_body-holo | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/barney_body-holo.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/barney_body-holo.bmp) |  |
+| barney_body-intro | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/barney_body-intro.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/barney_body-intro.bmp) |  |
+| barney_legs | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/barney_legs.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/barney_legs.bmp) |  |
+| barney_legs-holo | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/barney_legs-holo.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/barney_legs-holo.bmp) |  |
+| barney_legs-intro | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/barney_legs-intro.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/barney_legs-intro.bmp) |  |
+| dc_gman_head_top | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/dc_gman_head_top.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/dc_gman_head_top.bmp) |  |
+| psx_v_satchel | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/psx_v_satchel.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/psx_v_satchel.bmp) |  |
+| Shotgun_ammo_box | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/Shotgun_ammo_box.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/Shotgun_ammo_box.bmp) |  |
+| tripmine_reference | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/tripmine_reference.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/tripmine_reference.bmp) |  |
+| v_rpg_reference | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/mdl/models_hd/v_rpg_reference.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/mdl/models_hd/v_rpg_reference.bmp) |  |
+
+## barney.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| +0_coolant | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+0_coolant.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+0_coolant.bmp) |  |
+| +0aux_pwr | AUXILIARY<br>POWER STATUS<br>OFF ON | STATUS DA<br>ENERGIA AUXILIAR<br>DES LIG | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+0aux_pwr.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+0aux_pwr.bmp) |  |
+| +0coolant | COOLANT<br>BASIN<br>FULL<br>COOLANT BASIN<br>AIRLOCK<br>SEALED | BACIA DE<br>REFRIGERANTE<br>CHEIA<br>CÂMARA DE VÁCUO DA<br>BACIA DE REFRIGERANTE<br>SELADA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+0coolant.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+0coolant.bmp) |  |
+| +0~battery2 | OFF ON<br>PWR | DES LIG<br>ENER | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+0~battery2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+0~battery2.bmp) |  |
+| +0~fgen_sw2 | POWER | ENERGIA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+0~fgen_sw2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+0~fgen_sw2.bmp) |  |
+| +0~payload | PAYLOAD<br>DENIED | CARGA<br>NEGADA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+0~payload.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+0~payload.bmp) |  |
+| +0~pwr_ind_01 | POWER | ENERGIA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+0~pwr_ind_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+0~pwr_ind_01.bmp) |  |
+| +A~fgen_sw2 | POWER | ENERGIA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+A~fgen_sw2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+A~fgen_sw2.bmp) |  |
+| +A~pwr_ind_01 | POWER | ENERGIA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+A~pwr_ind_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+A~pwr_ind_01.bmp) |  |
+| +a_coolant | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+a_coolant.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+a_coolant.bmp) |  |
+| +aaux_pwr | AUXILIARY<br>POWER STATUS<br>OFF ON | SSTATUS DA<br>ENERGIA AUXILIAR<br>DES LIG | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+aaux_pwr.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+aaux_pwr.bmp) |  |
+| +acoolant | COOLANT BASIN<br>EMPTY<br>COOLANT BASIN<br>AIRLOCK<br>OPEN | BACIA DE<br>REFRIGERANTE<br>VAZIA<br>CÂMARA DE VÁCUO DA<br>BACIA DE REFRIGERANTE<br>ABERTA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+acoolant.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+acoolant.bmp) |  |
+| +agame | GAME<br>OVER | FIM DE<br>JOGO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+agame.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+agame.bmp) |  |
+| +a~payload | INSERT<br>PAYLOAD | INSERIR<br>CARGA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/+a~payload.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/+a~payload.bmp) |  |
+| SIGN_machinery | CAUTION<br>EXPLOSIVE MATERIAL<br>MAY DAMAGE<br>MACHINERY | CUIDADO<br> MATERIAL EXPLOSIVO<br>PODE DANIFICAR<br>MAQUINÁRIO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/SIGN_machinery.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/SIGN_machinery.bmp) |  |
+| ba_books | The Truth About Aliens<br>Government Conspiracies | A Verdade Sobre Alienígenas<br>Conspirações Governamentais | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_books.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_books.bmp) |  |
+| ba_cargo_01 | BLACK MESA RESEARCH FACILITY | INSTALAÇÃO DE PESQUISA BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_cargo_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_cargo_01.bmp) |  |
+| ba_cargo_02 | BLACK MESA RESEARCH FACILITY | INSTALAÇÃO DE PESQUISA BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_cargo_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_cargo_02.bmp) |  |
+| ba_cargo_03 | BLACK MESA RESEARCH FACILITY | INSTALAÇÃO DE PESQUISA BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_cargo_03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_cargo_03.bmp) |  |
+| ba_co2_sign | CO²<br>HIGH<br>PRESSURE<br>NON-FLAMMABLE<br>GAS | CO²<br>GÁS NÃO<br>INFLAMÁVEL DE<br>ALTA PRESSÃO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_co2_sign.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_co2_sign.bmp) |  |
+| ba_focuser_03 | FOCUSER<br>EMITTERS<br>ALIGNED | EMISSORES DO<br>FOCALIZADOR<br>ALINHADOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_focuser_03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_focuser_03.bmp) |  |
+| ba_ngin_side | BLACK MESA<br>RESEARCH LABS | BLACK MESA<br>LABORATÓRIOS<br>DE PESQUISA  | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_ngin_side.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_ngin_side.bmp) |  |
+| ba_oldmed_top | FIRST AID<br>STATION | ESTAÇÃO DE<br>PRIMEIROS SOCORROS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_oldmed_top.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_oldmed_top.bmp) |  |
+| ba_pguage | SYSTEM<br>PRESSURE | PRESSÃO DO<br>SISTEMA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_pguage.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_pguage.bmp) |  |
+| ba_power_03 | RESERVE<br>COOLANT<br>BASIN | BACIA DE<br>RESERVA DE<br>REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_power_03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_power_03.bmp) |  |
+| ba_propaganda1 | Training saves lives! | Treinamento salva vidas! | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_propaganda1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_propaganda1.bmp) |  |
+| ba_propaganda2 | Success! | Sucesso! | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_propaganda2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_propaganda2.bmp) |  |
+| ba_propaganda3 | The future! | O futuro! | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_propaganda3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_propaganda3.bmp) |  |
+| ba_pwr_01 | LEVEL 2<br>ACCESS LIFT | NÍVEL 2<br>ELEVADOR DE<br>ACESSO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_pwr_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_pwr_01.bmp) |  |
+| ba_pwr_02 | DANGER<br>COOLANT<br>CHEMICAL<br>HAZARD | PERIGO<br>REFRIGERANTE<br>RISCO<br>QUÍMICO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_pwr_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_pwr_02.bmp) |  |
+| ba_pwr_04 | AUXILIARY<br>GENERATOR<br>ACCESS | ACESSO AO<br>GERADOR<br>AUXILIAR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_pwr_04.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_pwr_04.bmp) |  |
+| ba_pwr_05 | AUXILIARY<br>GENERATOR<br>ACCESS | ACESSO AO<br>GERADOR<br>AUXILIAR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_pwr_05.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_pwr_05.bmp) |  |
+| ba_rechargeb | CHARGING<br>STATION | ESTAÇÃO DE<br>CARREGAMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_rechargeb.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_rechargeb.bmp) |  |
+| ba_sign_01 | PRESSURE<br>RELEASE<br>VALVE | VÁLVULA DE<br>LIBERAÇÃO<br>DE PRESSÃO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_01.bmp) |  |
+| ba_sign_02 | SURFACE<br>ACCESS | ACESSO À<br>SUPERFÍCIE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_02.bmp) |  |
+| ba_sign_03 | Maintenance<br>Office | Escritório de<br>Manutenção | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_03.bmp) |  |
+| ba_sign_05 | SECURITY<br>LOCKER | DEPÓSITO DE<br>SEGURANÇA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_05.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_05.bmp) |  |
+| ba_sign_08 | LOADING DOCK<br>FREIGHT WAREHOUSE<br>AUTHORIZED<br>PERSONNEL ONLY | DOCA DE CARGA<br>ARMAZÉM<br>DE CARGA<br>SOMENTE PESSOAL<br>AUTORIZADO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_08.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_08.bmp) |  |
+| ba_sign_11 | WAREHOUSE<br>SECURITY<br> <br>FREIGHT<br>YARD | SEGURANÇA<br>DO ARMAZÉM<br> <br>PÁTIO DE<br>CARGA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_11.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_11.bmp) |  |
+| ba_sign_12 | MAIN<br>STAIRWELL<br> <br>YARD<br>MANAGER | ESCADARIA<br>PRINCIPAL<br> <br>GERENTE<br>DO PÁTIO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_12.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_12.bmp) |  |
+| ba_sign_13 | FREIGHT<br>RECORDS<br> <br>STORAGE<br>ROOM | REGISTROS<br>DE CARGAS<br> <br>SALA DE<br>DEPÓSITO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_13.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_13.bmp) |  |
+| ba_sign_14 | PARCEL<br>RECEIVING<br> <br>SHIPPING<br>RECEIVING | RECEBIMENTO<br>DE PACOTES<br> <br>RECEBIMENTO<br>DE ENVIOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_14.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_14.bmp) |  |
+| ba_sign_15 | STORAGE<br>AREA 2<br>STORAGE<br>AREA 3 | ARMAZÉM<br>ÁREA 2<br>ARMAZÉM<br>ÁREA 3 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_15.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_15.bmp) |  |
+| ba_sign_16 | STORAGE<br>AREA 2<br>STORAGE<br>AREA 1 | ARMAZÉM<br>ÁREA 2<br>ARMAZÉM<br>ÁREA 1 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_16.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_16.bmp) |  |
+| ba_sign_17 | FREIGHT<br>MANAGEMENT<br>OFFICES | ESCRITÓRIOS<br> DE GESTÃO<br>DE CARGAS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_17.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_17.bmp) |  |
+| ba_sign_18 | DRAINAGE<br>CANAL<br>ACCESS | ACESSO AO<br>CANAL DE<br>DRENAGEM | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_18.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_18.bmp) |  |
+| ba_sign_20 | TRAIN YARD<br>FREIGHT<br>WAREHOUSE<br>SOUTH EXIT | PÁTIO<br>FERROVIÁRIO<br>ARMAZÉN<br>DE CARGA<br>SAÍDA SUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_20.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_20.bmp) |  |
+| ba_sign_21 | STEAM<br>TUNNEL<br>MAINTENANCE<br>AREA | ÁREA DE<br>MANUTENÇÃO<br>DO TÚNEL<br>DE VAPOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_21.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_21.bmp) |  |
+| ba_sign_23 | STEAM<br>TUNNEL<br>ACCESS | ACESSO<br>AO TÚNEL<br>DE VAPOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_23.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_23.bmp) |  |
+| ba_sign_26 | BASEMENT<br>ACCESS | ACESSO<br>AO PORÃO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_26.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_26.bmp) |  |
+| ba_sign_27 | WAREHOUSE<br>BASEMENT | PORÃO DO<br>ARMAZÉM | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_27.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_27.bmp) |  |
+| ba_sign_28 | STEAM TUNNEL<br>ACCESS ELEVATOR<br> <br>MAIN STAIRWELL | ACESSO AO ELEVADOR<br>DO TÚNEL DE VAPOR<br><br>ESCADA PRINCIPAL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_28.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_28.bmp) |  |
+| ba_sign_29 | FREIGHT<br>SECURITY<br> <br>FREIGHT<br>WAREHOUSE | SEGURANÇA<br>DE CARGA<br> <br>ARMAZÉM<br>DE CARGA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_29.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_29.bmp) |  |
+| ba_sign_30 | FREIGHT CAR<br>STORAGE YARD<br>ACCESS<br> <br>FREIGHT CAR<br>STORAGE BAYS | ACESSO<br>AO PÁTIO DE<br>ARMAZENAMENTO<br>DE VAGÕES<br> <br>COMPARTIMENTO<br>DE ARMAZENAMENTO<br>DE VAGÕES | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_30.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_30.bmp) |  |
+| ba_sign_31 | NEW MEXICO<br>RAILROAD LINE<br>ACCESS TUNNEL<br> <br>RAILROAD YARD<br>TOW ENGINE<br>BAY 5 | TÚNEL DE<br>ACESSO À LINHA<br>FERROVIÁRIA DO<br>NOVO MEXICO<br> <br>COMPARTIMENTO 5<br>DO REBOQUE DO<br>PÁTIO FERROVIÁRIO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_31.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_31.bmp) |  |
+| ba_sign_32 | RAILROAD YARD<br>TURNTABLE<br>ACCESS<br> <br>LOADING DOCK<br>FREIGHT WAREHOUSE<br>ACCESS | ACESSO À<br>PLATAFORMA<br>GIRATÓRIA DO<br>PÁTIO FERROVIÁRIO<br> <br>ACESSO À DOCA DE<br>CARGA/ARMAZÉM<br>DE CARGA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_32.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_32.bmp) |  |
+| ba_sign_33 | TURNTABLE<br>CONTROLS<br> <br>STAIRWELL | CONTROLES DA<br>PLATAFORMA<br> <br>ESCADARIA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_33.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_33.bmp) |  |
+| ba_sign_34 | SECTION A-17<br>PROTOTYPE LABS<br>HIGH SECURITY<br>ACCESS REQUIRED | LABS. DE PROTÓTIPOS<br>SEÇÃO A-17<br>NECESSÁRIO ACESSO<br>DE ALTA SEGURANÇA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_34.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_34.bmp) |  |
+| ba_sign_35 | OUT<br>OF<br>ORDER | FORA<br>DE<br>SERVIÇO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_35.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_35.bmp) |  |
+| ba_sign_40 | BAY 5<br>DOOR<br> <br>TURNTABLE<br>CONTROLS | PORTA DO<br>COMP. 5<br> <br>CONTROLES DA<br>PLATAFORMA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_40.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_40.bmp) |  |
+| ba_sign_dan_01 | DANGER<br>HIGH<br>TEMPERATURE<br>STEAM PIPES | PERIGO<br>TUBOS DE<br>VAPOR DE ALTA<br>TEMPERATURA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_dan_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_dan_01.bmp) |  |
+| ba_sign_elevato | SECTOR - G<br>ACCESS<br>(LEVEL 1 - LEVEL 2 - LEVEL 4)| SETOR - G<br>ACESSO<br>(NÍVEL 1 - NÍVEL 2 - NÍVEL 4) | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_elevato.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_elevato.bmp) |  |
+| ba_sign_press | PRESSURE<br>VALVE | VALVULA DE<br>PRESSÃO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_press.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_press.bmp) |  |
+| ba_sign_wall1 | H-E PARTICLE LABS<br>REFRESHMENTS<br>AREA 3 SECURITY | LABS. DE PARTÍCULAS H-E<br>REFRESCOS<br>SEGURANÇA DA ÁREA 3 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_wall1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_wall1.bmp) |  |
+| ba_sign_wall2 | PERSONNEL FACILITIES | VESTIÁRIO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_wall2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_wall2.bmp) |  |
+| ba_sign_wall3 | ARMORY<br>VIDEO SURVEILLANCE | ARSENAL<br>SALA DE MONITORAMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_wall3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_wall3.bmp) |  |
+| ba_sign_wall4 | SECTOR G MAIN<br>ACCESS LIFT | ELEVADOR PRINCIPAL DE<br>ACESSO AO SETOR G | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_sign_wall4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_sign_wall4.bmp) |  |
+| ba_strwell_01 | BASEMENT<br>FIRST FLOOR | PORÃO<br>PRIMEIRO ANDAR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_strwell_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_strwell_01.bmp) |  |
+| ba_strwell_02 | SECOND FLOOR<br>THIRD FLOOR | SEGUNDO ANDAR<br>TERCEIRO ANDAR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_strwell_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_strwell_02.bmp) |  |
+| ba_telesign1 | MAIN<br>POWER | ENERGIA<br>PRINCIPAL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_telesign1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_telesign1.bmp) |  |
+| ba_telesign2 | DISP. FIELD<br>DAMPING LOCKS | TRAVAS DE AMORTECIMENTO<br>DO CAMPO DE<br>DESLOCAMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_telesign2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_telesign2.bmp) |  |
+| ba_wd_crate_03 | BLACK MESA | BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_wd_crate_03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_wd_crate_03.bmp) |  |
+| ba_wd_crate_04 | BLACK MESA<br>RESEARCH<br>FACILITY | INSTALAÇÃO DE<br>PESQUISA<br>BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ba_wd_crate_04.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ba_wd_crate_04.bmp) |  |
+| battery2 | OFF ON | DES LIG | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/battery2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/battery2.bmp) |  |
+| brrl_cool_01 | COOLANT  | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/brrl_cool_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/brrl_cool_01.bmp) |  |
+| brrl_cool_02 | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/brrl_cool_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/brrl_cool_02.bmp) |  |
+| brrl_cool_03 | COOLANT | REFRIGERANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/brrl_cool_03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/brrl_cool_03.bmp) |  |
+| crate_06 | BLACK MESA RESEARCH FACILITY | INSTALAÇÃO DE PESQUISA BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/crate_06.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/crate_06.bmp) |  |
+| crate_07 | BLACK MESA RESEARCH FACILITY | INSTALAÇÃO DE PESQUISA BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/crate_07.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/crate_07.bmp) |  |
+| crate_08 | BLACK MESA RESEARCH FACILITY<br>CAUTION<br>EXPLOSIVES | INSTALAÇÃO DE PESQUISA BLACK MESA<br>CUIDADO<br>EXPLOSIVOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/crate_08.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/crate_08.bmp) |  |
+| crate_09 | CAUTION<br>EXPLOSIVES | CUIDADO<br>EXPLOSIVOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/crate_09.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/crate_09.bmp) |  |
+| crate_wd_03 | BLACK MESA | BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/crate_wd_03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/crate_wd_03.bmp) |  |
+| crate_wd_04 | BLACK MESA<br>RESEARCH<br>FACILITY | INSTALAÇÃO<br>DE PESQUISA<br>BLACK MESA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/crate_wd_04.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/crate_wd_04.bmp) |  |
+| ele_panel_01 | ACCESS | ACESSO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/ele_panel_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/ele_panel_01.bmp) |  |
+| game_01 | DANTE'S<br>REVENGE | A VINGANÇA<br>DE DANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/game_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/game_01.bmp) |  |
+| game_02 | PRAXWARS 2<br>DANTE'S REVENGE | PRAXWARS 2<br>A VINGANÇA DE DANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/game_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/game_02.bmp) |  |
+| game_04 | DANTE'S<br>REVENGE | A VINGANÇA<br>DE DANTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/game_04.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/game_04.bmp) |  |
+| in_out_butt | IN<br>OUT | DENTRO<br>FORA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/in_out_butt.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/in_out_butt.bmp) |  |
+| machine_base1 | MAIN FLUID LEVEL<br>FLOW DIRECTION LINE SELECT | NÍVEL DO FLUIDO PRINCIPAL<br>DIREÇÃO DO FLUXO SELEÇÃO DE LINHA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/machine_base1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/machine_base1.bmp) |  |
+| machine_base2 | DRAIN<br>(FILL) | DRENAGEM<br>(PREENCHIMENTO) | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/machine_base2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/machine_base2.bmp) |  |
+| metal_ccu | CRANE<br>CONTROL<br>UNIT | UNIDADE DE<br>CONTROLE DO<br>GUINDASTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/metal_ccu.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/metal_ccu.bmp) |  |
+| mil_crate_1 | 50. cal MOUNTED<br>MACHINE GUN<br>USMC<br>ORDNANCE | METRALHADORA<br>MONTADA cal .50<br>MUNIÇÕES<br>DO USMC | 💬 Adaptad translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/mil_crate_1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/mil_crate_1.bmp) |  |
+| payload_01 | INSERT<br>PAYLOAD | INSERIR<br>CARGA ÚTIL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/payload_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/payload_01.bmp) |  |
+| payload_02 | PAYLOAD<br>DENIED | CARGA<br>NEGADA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/payload_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/payload_02.bmp) |  |
+| payload_03 | PAYLOAD<br>ACCEPTED | CARGA<br>ACEITA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/payload_03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/payload_03.bmp) |  |
+| power_meter_01 | POWER METER<br>LOW HIGH | MEDIDOR DE ENERGIA<br>BAIXA ALTA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/power_meter_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/power_meter_01.bmp) |  |
+| sign_acc_pnt_b0 | DRAINAGE<br>CANAL<br>ACCESS<br>ENTRY<br>POINT B-03 | ACESSO AO<br>CANAL DE<br>DRENAGEM<br>PONTO DE<br>ENTRADA B-03 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_acc_pnt_b0.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_acc_pnt_b0.bmp) |  |
+| sign_aux_gen_01 | AUXILIARY<br>GENERATOR<br>ACCESS | ACESSO AO<br>GERADOR<br>AUXILIAR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_aux_gen_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_aux_gen_01.bmp) |  |
+| sign_aux_gen_01 | AUXILIARY<br>REACTOR<br>ACCESS | ACESSO<br>AO REATOR<br>AUXILIAR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_aux_react.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_aux_react.bmp) |  |
+| sign_bridge_01 | WARNING!<br>DO NOT ACTIVATE<br>GENERATORS WHILE<br>BRIDGE IS EXTENDED | ATENÇÃO!<br>NÃO ATIVE OS GERADORES<br>ENQUANTO NA PONTE<br>ESTIVER ESTENDIDA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_bridge_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_bridge_01.bmp) |  |
+| sign_cool_pmp | COOLANT<br>PUMP | BOMBA DE<br>RESFRIAMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_cool_pmp.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_cool_pmp.bmp) | 
+| sign_direct_01 | STORAGE AREAS 2 AND 3<br>VEHICLE REPAIR<br>EMPLOYEE PARKING | ARMAZÉM 2 E 3<br>REPARO DE VEÍCULOS<br>ESTACIONAMENTO DE FUNCIONÁRIOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_direct_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_direct_01.bmp) |  |
+| sign_direct_02 | SERVICE ELEVATOR<br>EMPLOYEE ELEVATOR | ELEVADOR DE SERVIÇO<br>ELEVADOR DE FUNCIONÁRIOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_direct_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_direct_02.bmp) |  |
+| sign_displc_01 | DISPLACEMENT<br>FIELD LAB<br>ACCESS | ACESSO AO<br>LAB. DE CAMPO DE<br>DESLOCAMENTO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_displc_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_displc_01.bmp) |  |
+| sign_drain_exit | DRAINAGE<br>CANAL<br>EXIT | SAÍDA DO<br>CANAL DE<br>DRENAGEM | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_drain_exit.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_drain_exit.bmp) |  |
+| sign_east_01 | BLACK MESA<br>EAST PERSONNEL<br>ENTRANCE | BLACK MESA<br>ENTRADA LESTE<br>DE FUNCIONÁRIOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_east_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_east_01.bmp) |  |
+| sign_elev_01 | ELEVATOR<br>ACCESS | ACESSO AO<br>ELEVADOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_elev_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_elev_01.bmp) |  |
+| sign_exp_mat_01 | WARNING!<br>KEEP EXPLOSIVE<br>MATERIAL<br>OUT OF CANAL | ATENÇÃO!<br>MANTENHA MATERIAL<br>EXPLOSIVO FORA<br>DO CANAL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_exp_mat_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_exp_mat_01.bmp) |  |
+| sign_flood | WARNING!<br>EXCESS WATER FROM<br>CANAL FLOODING | ATENÇÃO!<br>EXCESSO DE ÁGUA<br>DEVIDO A IMUNDAÇÃO<br>DO CANAL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_flood.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_flood.bmp) |  |
+| sign_lift_contr | LIFT<br>CONTROL | CONTROLE<br>DO ELEVADOR | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_lift_contr.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_lift_contr.bmp) |  |
+| sign_n_tnnl | NORTH<br>TUNNEL<br>ACCESS | ACESSO<br>AO TÚNEL<br>NORTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_n_tnnl.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_n_tnnl.bmp) |  |
+| sign_n_tnnl2 | NORTH<br>TUNNEL | TÚNEL<br>NORTE | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_n_tnnl2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_n_tnnl2.bmp) |  |
+| sign_out_a_or | OUT<br>OF<br>ORDER | FORA<br>DE<br>SERVIÇO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_out_a_or.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_out_a_or.bmp) |  |
+| sign_pizza_01 | BIG TONY'S<br>PIZZA | GRANDE PIZZA<br>DO TONY | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_pizza_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_pizza_01.bmp) |  |
+| sign_press | PRESSURE<br>VALVE | VALVULA DE<br>PRESSÃO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_press.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_press.bmp) |  |
+| sign_pwr_01 | POWER CELL<br>DELIVERY LIFT<br> <br>POWER CELL<br>CHARGING STATION | ELEVADOR DE<br>ENTREGA DE<br>CÉLULAS DE<br>ENERGIA<br> <br>ESTAÇÃO DE<BR>CARREGAMENTO<br>DE CÉLULAS<BR>DE ENERGIA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_pwr_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_pwr_01.bmp) |  |
+| sign_pwr_cell | POWER CELL<br>CHARGE STATION<br>ACCESS | ACESSO À ESTAÇÃO<br>DE CARREGAMENTO<br>DE CÉLULAS DE ENERGIA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_pwr_cell.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_pwr_cell.bmp) |  |
+| sign_s_tnnl | SOUTH<br>TUNNEL<br>ACCESS | ACESSO<br>AO TÚNEL<br>SUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_s_tnnl.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_s_tnnl.bmp) |  |
+| sign_s_tnnl2 | SOUTH<br>TUNNEL | TÚNEL<br>SUL | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_s_tnnl2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_s_tnnl2.bmp) |  |
+| sign_small | SMALL MATERIALS<br>STORAGE AREA | ÁREA DE DEPÓSITO DE<br>MATERIAIS PEQUENOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_small.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_small.bmp) |  |
+| sign_taco_01 | TESLA'S<br>TACOS | TACOS<br>DO TESLA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_taco_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_taco_01.bmp) |  |
+| sign_tnnl_01 | EXIT<br>TUNNEL<br>ACCESS | ACESSO AO<br>TÚNEL DE<br>SÁIDA | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_tnnl_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_tnnl_01.bmp) |  |
+| sign_tunnel | BLACK MESA SOUTH<br>ACCESS TUNNEL<br>LENGTH: 5 MILES | TÚNEL DE ACESSO<br>SUL DE BLACK MESA<br>DISTÂNCIA: 8KM | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_tunnel.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_tunnel.bmp) |  |
+| sign_waste | DRAINAGE CANAL<br>WASTE CRUSHING<br>AND DISPOSAL<br>50 FT | CANAL DE DRENAGEM<br>ESMAGAMENTO E DESCARTE<br>DE RESÍDUOS<br>15 METROS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_waste.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_waste.bmp) |  |
+| sign_waste_02 | DRAINAGE CANAL<br>WASTE CRUSHING<br>AND DISPOSAL<br>10 FT | CANAL DE DRENAGEM<br>ESMAGAMENTO E DESCARTE<br>DE RESÍDUOS<br>3 METROS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/sign_waste_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/sign_waste_02.bmp) |  |
+| tram_map_01 | TRAM ROUTES<br>🔴 RED LINE<br>Level 3 Dormitories<br>Sector G Hydro Eletric<br>Area 3 Security<br>Freight Yard<br>🔵 BLUE LINE<br>Sector C Test Labs<br>Sector B Coolant Reserve<br>Area 9 Transit Hub<br>🟢 GREEN LINE<br>Level 1 Main Facility Entrance<br>Sector E Biodome Complex<br>Area 7 Recreational Facilities<br>Sector A Training Facility<br>🟡 YELLOW LINE<br>Sector D Adminiastration<br>High Altitude Launch Center<br>Sector F Lambda Complex<br>BROUGHT TO YOU BY<br>BLACK MESA TRANSIT AUTHORITY | ROTAS DO BONDE<br>🔴 LINHA VERMELHA<br>Dormitórios do Nível 3<br>Hidrelétrica do Setor G<br>Segurança da Área 3 <br>Pátio de Carga<br>🔵 LINHA AZUL<br>Laboratórios de Teste Setor C<br>Reservatório de Refrigerante do Setor B<br>Terminal de Trânsito da Área 9<br>🟢 LINHA VERDE<br>Entrada Principal do Nível 1<br>Complexo do Biodomo do Setor E<br>Instalações Recreativas da Área 7<br>Instalação de Treinamento do Setor A<br>🟡 LINHA AMARELA<br>Administração do Setor D<br>Centro de lançamento<br>de Alta Altitude<br>Complexo Lambda do Setor F<br>TRAZIDO A VOCÊ PELA AITORIDADE<br>DE TRÂNSITO DA BLACK MESA |  |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/tram_map_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/tram_map_01.bmp) |  |
+| xcrate_exp_01 | DANGER<br>EXPLOSIVES | PERIGO<br>EXPLOSIVOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/xcrate_exp_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/xcrate_exp_01.bmp) | ℹ️ Semi-Editável<br>✅ Ótima |
+| xcrate_exp_02 | EXPLOSIVES | EXPLOSIVOS | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/barney/xcrate_exp_02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/barney/xcrate_exp_02.bmp) | ℹ️ Rasterizada<br>✅ Perfeita  |
+
+## cached.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| LOADING | LOADING | CARREGANDO | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/cached/LOADING.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/cached/LOADING.bmp) |  |
+
+# decals.wad (✅ Revisado)
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| {sector_B_01 | SECTOR B LINE | LINHA DO SETOR B | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/decals/{sector_B_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/decals/{sector_B_01.bmp) | ℹ️ Rasterizada<br>✅ Perfeita |
+| {sector_c_01 | SECTOR C LINE | LINHA DO SETOR C | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/decals/{sector_c_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/decals/{sector_c_01.bmp) | ℹ️ Rasterizada<br>✅ Perfeita |
+| {sector_e_01 | SECTOR E LINE | LINHA DO SETOR E | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/decals/{sector_e_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/decals/{sector_e_01.bmp) | ℹ️ Rasterizada<br>✅ Perfeita |
+| {security_01 | SECURITY CHECKPOINT<br>AREA 9 | PONTO DE VERIFICAÇÃO<br>DE SEGURANÇA<br>ÁREA 9 | 🗨️ Raw translation |
+|  | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/Original/wad/decals/{security_01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life-Blue-Shift/refs/heads/main/PT-BR/Translation/wad/decals/{security_01.bmp) | ℹ️ Semi-Editável<br>✅ Ótima |
+</details>
+</details>
+
+<details>
   <summary><h2>Team Fortress Classic</h2></summary>
 
 <details>
