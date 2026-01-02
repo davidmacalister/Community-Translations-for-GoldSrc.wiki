@@ -1674,6 +1674,402 @@ sign77 | UNIT 1 POWER | UNIDADE 1 DE ENERGIA | 🗨️ Raw translation |
 </details>
 
 <details>
+  <summary><h2>Counter Strike</h2></summary>
+
+<details>
+  <summary><b>🇧🇷 PT-BR<b></summary>
+
+## cs_estate.bsp
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| ctbook | CT'S<br>are<br>from<br>VENUS | CT<br>são<br>de<br>VÊNUS
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_estate/ctbook.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_estate/ctbook.bmp)
+| egg1 | PROPZOrZ TO:<br>ZAPHOD = GOD | PROPZOrZ POR:<br>ZAPHOD = DEUS
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_estate/egg1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_estate/egg1.bmp)
+| mikegg | changing the world<br>one texture<br>at a time | mudando o mundo<br>com uma textura<br>de cada vez
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_estate/mikegg.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_estate/mikegg.bmp)
+| terrbook | TERRS<br>are<br>from<br>MARS | TERRORISTA<br>são<br>de<br>MARTE
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_estate/terrbook.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_estate/terrbook.bmp)
+
+## cs_office.bsp
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| fearferret | MAP BY:<br>HOBBIT<br>TEXTURES BY:SPHNX AND GEORGE POOSHOES | MAPA POR:<br>HOBBIT<br>TEXTURAS POR:SPHNX E GEORGE POOSHOES
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/fearferret.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/fearferret.bmp)
+| generic105_sp | Rocket<br>Pop | Decolada<br>Pop
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/generic105_sp.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/generic105_sp.bmp)
+| magizine_3 | Ammo<br>Fetish | Fetiche<br>por<br>Munições
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/magizine_3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/magizine_3.bmp)
+| magizine_4 | Llama | Lhama
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/magizine_4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/magizine_4.bmp)
+| magizine_5 | NEWS TIME | O TEMPO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/magizine_5.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/magizine_5.bmp)
+| of_boy_poster |  counter boys 4<br>new single: "We r0x0r"<br>release on 4 - 4 - 2000 | countra garotos 4<br>novo single: "Nós r0x0r"<br>lançado em 4 - 4 -2000
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/of_boy_poster.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/of_boy_poster.bmp)
+| of_daddy | who is j00 daddy?<br>adopt a fatherless<br>terrorist today<br>1-800-get-baby | quem é o pai de j00?<br>adote um orfão<br>terrorista hoje<br>1-800 para adotar um bebê
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/of_daddy.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/of_daddy.bmp)
+| of_got_milk | MILK | LEITE
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/of_got_milk.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/of_got_milk.bmp)
+| sphinx_board_1 | Mansa is<br>hobbit's<br>whore! | Mansa é<br>a putinha do<br>hobbit's | 
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/sphinx_board_1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/sphinx_board_1.bmp)
+| sphinx_garage_1 | GARAGE | GARAGEM
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/sphinx_garage_1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/sphinx_garage_1.bmp)
+| sphinx_poster_1 | fiscal analysis | análise fiscal
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/sphinx_overhead.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/sphinx_overhead.bmp)
+| sphinx_poster_1 | THE RANGERS | OS BRUTOS
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/sphinx_poster_1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/sphinx_poster_1.bmp)
+| sphinx_sign_3 | Bizzy Blaster<br>Labor Union | Associação<br>Bizzy Blaster
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_office/sphinx_sign_3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_office/sphinx_sign_3.bmp)
+
+## cs_siege.bsp
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| sge_thx | Would like to<br>thank...<br>joesmoe - Texture Guy<br>Cosmo Graph - Texture Site<br>Himself - Your Buddy! | Gostaria de<br>agradecer a...<br>joesmoe - Cara das Texturas<br>Cosmo Graph - Site de Texturas<br>Ele Mesmo - Seu Amigo!
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/cs_siege/sge_thx.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/cs_siege/sge_thx.bmp)
+
+## de_airstrip.bsp
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| sge_thx | A<br>PLANT HERE | A<br>PLANTE AQUI |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_airstrip/ikcrateg.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_airstrip/ikcrateg.bmp)
+| sge_thx | B<br>PLANT HERE | B<br>PLANTE AQUI |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_airstrip/ikcrateh.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_airstrip/ikcrateh.bmp)
+| monket | de_airstrip<br>by narby | de_airstrip<br>por narby
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_airstrip/monket.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_airstrip/monket.bmp)
+| monket2 | DE_AIRSHIP<br>by narby<br>art by iikka keranen<br>models by pickitup of dod fame!<br>special thanks to Erik Johnson<br>Eric Smith, Frank Nuccio, rizzuh,<br>puffycloud (monkey art specialist)<br>and digipal Luftwaffle. | DE_AIRSHIP<br>por narby<br>arte por iikka keranen<br>modelos por pickitup de dod fame!<br> agradecimentos especiais para Erik Johnson<br>Eric Smith, Frank Nuccio, rizzuh,<br>puffycloud (especialista na arte de macacos)<br>e digipal Luftwaffle.
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_airstrip/monket2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_airstrip/monket2.bmp)
+
+## de_dust2.bsp
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| djCredit1 | courtesy of GameHelper.com<br>Thanks to the following indiviuals:<br>Special mentions of the following:<br>...and all those i forgot.<br>...or neglected.<br>...or ignored.<br>...or lost. | cortesia do GameHelper.com<br>Agradecemos às seguintes pessoas:<br>Menções honrosas para os seguintes:<br>...e todos aqueles que eu esqueci.<br>...ou negligenciei.<br>...ou ignorei.<br>...ou perdi. 
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_dust2/djCredit1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_dust2/djCredit1.bmp)
+| djCredit2 | in memory of<br>Justin DeJong | em memória de<br>Justin DeJong
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_dust2/djCredit2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_dust2/djCredit2.bmp)
+| SandWllDoorDJ1 | STAY<br>OUT | CAI<br>FORA
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_dust2/SandWllDoorDJ1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_dust2/SandWllDoorDJ1.bmp)
+
+## de_inferno.bsp
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| sign4 | 
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_inferno/de_inferno.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_inferno/de_inferno.bmp)
+
+## de_survivor.bsp
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| 3dmeast2 | DE_SURVIVOR created by 3D_Mike<br>Special thanks go out to:<br>RA7 - for his website at www.lammaniaX.com<br>One - for letting me use the Intergraph yet again<br>Squid [www.cs-maps.co.uk] - for his support<br>[CaM]Spoon - for his ''special powers''<br>The entire OOPS-clan - for their Wisdom<br>RIK, my little big man and CIS...<br>Bugsquad: [ORU]Joe - Nighty and the OOClan - mrBill - Shenji - MishkiN - Madme | DE_SURVIVOR criado por 3D_Mike<br>Agradecimentos especiais:<br>RA7 - visite seu website em www.lammaniaX.com<br>One - por me deixar usar a Intergraph mais uma vez<br>Squid [www.cs-maps.co.uk] - pelo suporte<br>[CaM]Spoon - por seus ''poderes especiais''<br>Todo o OOPS-clan - por sua Sabedoria<br>RIK, meu pequeno grande homem e CIS...<br>Bugsquad:[ORU]Joe - Nighty e OOClan - mrBill - Shenji - MishkiN - Madme
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmeast2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmeast2.bmp)
+| 3dmlan1 | Type Type<br>3D_Mike RA7 <br>Type Type<br>One RA7<br>Type Type<br>RA7 Omuh Hen<br>Type Type<br>Bass Bass | Tipo Tipo<br>3D_Mike RA7 <br>Tipo Tipo<br>One RA7<br>Tipo Tipo<br>RA7 Omuh Hen<br>Tipo Tipo<br>Bass Bass
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmlan1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmlan1.bmp)
+| 3dmlan2 | Type Type<br>3D_Mike Sceam <br>Type Type<br>BLIN Starvin<br>Type Type<br>BLIN Jeroen<br>Type Type<br>Scuad Jeroen | Tipo Tipo<br>3D_Mike Sceam <br>Tipo Tipo<br>BLIN Starvin<br>Tipo Tipo<br>BLIN Jeroen<br>Tipo Tipo<br>Scuad Jeroen
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmlan2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmlan2.bmp)
+| 3dmlanmaniax |LanManiaX<br>Your inflatable LAN-friends! | LanManiaX<br>Seus LAN-amigos infláveis!
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmlanmaniax.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmlanmaniax.bmp)
+| 3dmonly | THE ONLY CRATE<br>IN THE MAP! | A ÚNICA CAIXA<br>NO MAPA!
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmonly.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmonly.bmp)
+| 3dmplane1 | OOPS AIR |OOPS AÉREO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmplane1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmplane1.bmp)
+| 3dmplane2 | OOPS AIR | OOPS AÉREO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmplane2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmplane2.bmp)
+| 3dmsigngla | Glacier | Geleira
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmsigngla.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmsigngla.bmp)
+| 3dmsignrav | Ravine | Ravina
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmsignrav.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmsignrav.bmp)
+| 3dmsignski | Ski resort | Estação de esqui
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmsignski.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmsignski.bmp)
+| 3dmtail1 | OOPS AIR |OOPS AÉREO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmtail1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmtail1.bmp)
+| 3dmtail2 | OOPS AIR | OOPS AÉREO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/de_survivor/3dmtail2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/de_survivor/3dmtail2.bmp)
+
+## fy_pool_day.bsp
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| nocrap |  | não defeque<br>na piscina
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/fy_pool_day/nocrap.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/fy_pool_day/nocrap.bmp)
+| poolrules | | REGRAS DO FY_POOL<br>1. Não plante a bomba<br>2. Não corra<br>3. Não defeque na piscina<br>4. Baixe outros mapas do Squall
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/bsp/fy_pool_day/poolrules.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/bsp/fy_pool_day/poolrules.bmp)
+
+## models
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| Untitled-1 | | HAXOR<br>VINHO FINO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/mdl/models/Untitled-1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/mdl/models/Untitled-1.bmp)
+| wessex2-A | | Resgate<br>no Ártico
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/mdl/models/wessex2-A.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/mdl/models/wessex2-A.bmp)
+| wessex2-O | | LARANJA<br>PETROLÍFERA
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/mdl/models/wessex2-O.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/mdl/models/wessex2-O.bmp)
+| wessex3 | 
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/mdl/models/wessex3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/mdl/models/wessex3.bmp)
+
+## sprites
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| 640hud1 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud1.bmp)
+| 640hud2 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud2.bmp)
+| 640hud3 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud3.bmp)
+| 640hud4 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud4.bmp)
+| 640hud5 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud5.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud5.bmp)
+| 640hud6 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud6.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud6.bmp)
+| 640hud7 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud7.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud7.bmp)
+| 640hud10 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud10.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud10.bmp)
+| 640hud11 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud11.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud11.bmp)
+| 640hud12 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud12.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud12.bmp)
+| 640hud13 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud13.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud13.bmp)
+| 640hud14 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud14.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud14.bmp)
+| 640hud15 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud15.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud15.bmp)
+| 640hud16 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud16.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud16.bmp)
+| 640hud17 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud17.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud17.bmp)
+| 640hud18 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud18.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud18.bmp)
+| 640hud19 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud18.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud18.bmp)
+| 640hud20 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/spr/sprites/640hud20.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/spr/sprites/640hud20.bmp)
+
+## chateau.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| cxmap | de_chateau<br>original plans | de_chateau<br>planos originais
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/chateau/cxmap.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/chateau/cxmap.bmp)
+
+## cs_assault.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| c_sign_blarco | BLARCO CORP.<br>SUPPLY DEPOT<br>72th STREET | CORP. BLARCO<br>DEPÓSITO DE<br>ABASTECIMENTO<br>RUA 72
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_assault/c_sign_blarco.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_assault/c_sign_blarco.bmp)
+
+## cs_bdog.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| ad_Popdog | "The Dog That Refreshes!"<br>pop dog<br>HEALTHFUL!<br>FORTIFIED!<br>ASK YOUR<br>GROCER TODAY! | "O cão que refresca!"<br>pop dog<br>Saudável!<br>Fortificado!<br>Procure hoje mesmo<br>na loja mais próxima! 
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_bdog/ad_Popdog.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_bdog/ad_Popdog.bmp)
+| CaseEnd | RADIOACTIVE | RADIOATIVO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_bdog/CaseEnd.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_bdog/CaseEnd.bmp)
+| CaseTop | RADIOACTIVE | RADIOATIVO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_bdog/CaseTop.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_bdog/CaseTop.bmp)
+| s_TrainyardA | Trainyard A | Pátio ferroviário A
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_bdog/s_TrainyardA.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_bdog/s_TrainyardA.bmp)
+| s_TrainyardB | Trainyard B |Pátio ferroviário B
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_bdog/s_TrainyardB.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_bdog/s_TrainyardB.bmp)
+| TrainSide01-2a | pop<br>dog<br>"The dog that refreshes!" | pop<br>dog<br>"O cão que refresca!"
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_bdog/TrainSide01-2a.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_bdog/TrainSide01-2a.bmp)
+
+## cs_cbble.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| CastSign1 | Main visitor entrance<br>Gift Shop<br>Main display<br>Ticket office<br>Maps & Leaflets<br>Opening Times | Entrada para visitantes<br>Loja de presentesTela principal<br>Bilheteria<br>Mapa e folhetos<br>Horário de funcionamento
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_cbble/CastSign1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_cbble/CastSign1.bmp)
+| CastSign1b | Opening times<br>Weekdays 8am to 8pm<br>Saturdays 9am to 5pm<br>Sundays closed<br>Admission<br>Admission € 2.40 adults<br>€1.60 children under 16<br>and senior citizens | Horários de funcionamento<br>Dias da semana, das 8h às 20h<br>Nos sábados, das 9h as 17h<br>Nos domingos, fechados<br>Admissões<br>Entrada €2,40 adultos<br>€1,60 criança menos de 16 anos<br>e cidadões idosos
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_cbble/CastSign1b.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_cbble/CastSign1b.bmp)
+| CastSign2 |Gift Shop<br>Open 8am to 4pm weekdays<br>10am to 2pm Saturdays | Loja de Presentes<br>Aberto: 8h até 17h semanalmente<br>11h até 15h nos sábados
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_cbble/CastSign2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_cbble/CastSign2.bmp)
+| CastSign3 | Exhibit 4<br>This exhibit is currently closed<br>for renovation. We expect this to be completed this Autumn.<br>Please come back soon. | Exibição 4<br>Essa exposição está fechada para reforma<br>no momento. Esperamos que ela seja<br>concluída no outono.<br>Por favor, volte mais tarde.
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_cbble/CastSign3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_cbble/CastSign3.bmp)
+| CastSignFood | Snack Menu<br>Crisps:<br>Salted<br>Cheese & Onion<br>Salt & Vinegar<br>Bacon<br>Chicken<br>Ice Lollies:<br>*** Please ask for the full range<br>Drinks:<br>*** Please, ask for the full range<br>Tea / Coffee<br>Orange Squesh<br>Orange Juice<br>w/ice:<br>Cola<br>Lemonade | Cardápio:<br>Batata Frita:<br>Com Sal<br>Queijo e Cebola<br>Sal e Vinagre<br>Bacon<br>Galinha<br>Pirulitos de Gelo:*** Por favor, solicite a lista completa.<br>Bebidas:<br>*** Por favor, solicite a lista completa.<br>Chá / Café<br>Xarope de laranja<br>Suco de laranja<br>c/ Gelo:<br>Coca<br>Limonada
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_cbble/CastSignFood.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_cbble/CastSignFood.bmp)
+| CastSignSm2 |  ENTRANCE | ENTRADA
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_cbble/CastSignSm2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_cbble/CastSignSm2.bmp)
+| CastSignSm3 | CHAMBER | CÂMARA
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_cbble/CastSignSm3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_cbble/CastSignSm3.bmp)
+| CastYummy | Wall's<br>ice cream | Kibon
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_cbble/CastYummy.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_cbble/CastYummy.bmp)
+
+## cs_dust.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| SandWllDoor2 | No<br>Exit | Sem<br>Saída |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_dust/SandWllDoor2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_dust/SandWllDoor2.bmp)
+
+## cs_havana.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| cucredits | cs_havana | cs_havana
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_havana/cucredits.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_havana/cucredits.bmp)
+
+## cs_office.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| +0of_easter | map created during a log day at the office by<br>Hobbit<br>texturing stapled together by<br>Locknut, Some and George Pooshoes<br>sky was made and presented to the board by aIX | mapa criado durante um longo dia no escritório por<br>Hobbit<br>texturas grampeadas por<br>Locknut, Smoe e George Pooshoes<br>o céu foi feito e apresentado ao conselho por<br>aIX 
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/+0of_easter.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/+0of_easter.bmp)
+| +1of_easter | map created during a log day at the office by<br>Hobbit<br>texturing stapled together by<br>Locknut, Some and George Pooshoes<br>sky was made and presented to the board by aIX | mapa criado durante um longo dia no escritório por<br>Hobbit<br>texturas grampeadas por<br>Locknut, Smoe e George Pooshoes<br>o céu foi feito e apresentado ao conselho por<br>aIX 
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/+1of_easter.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/+1of_easter.bmp)
+| +CrdBrdTop | UP | TOPO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/CrdBrdTop.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/CrdBrdTop.bmp)
+| magcover1 | 
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/magcover1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/magcover1.bmp)
+| magcover2 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/magcover2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/magcover2.bmp)
+| magcover3 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/magcover3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/magcover3.bmp)
+| magcover4 |
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/magcover4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/magcover4.bmp)
+| of_billboard | AD SPACE<br>FOR SALE<br>to Advertise with us<br>today, call<br>1-800-555-1337 | ESPAÇO<br>PUBLICITÁRIO<br>À VENDA<br>Para anunciar conosco<br>hoje, ligue<br>1-800-555-1337
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/of_billboard.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/of_billboard.bmp)
+| of_got_milk | MILK | LEITE
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/of_got_milk.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/of_got_milk.bmp)
+| sign_Prsdnt | President | Presidente
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cs_office/sign_Prsdnt.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cs_office/sign_Prsdnt.bmp)
+
+## cstraining.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| csblastdoor | DANGER<br>BLAST DOORS | PERIGO<br>PORTÃO BLINDADO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/csblastdoor.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/csblastdoor.bmp)
+| cstrain0 | ARMOURY | ARSENAL
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain0.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain0.bmp)
+| cstrain1 | C.T.T.C<br>TACTICAL<br>TRAINING | C.T.C.T<br>TREINAMENTO<br>TÁTICO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain1.bmp)
+| cstrain2 | C.T.T.C<br>ZONE 1 | C.T.C.T<br>ZONA 1
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain2.bmp)
+| cstrain3 | C.T.T.C<br>ZONE 3 | C.T.C.T<br>ZONA 3
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain3.bmp)
+| cstrain4 | C.T.T.C<br>ZONE 2 | C.T.C.T<br>ZONA 2
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain4.bmp)
+| cstrain5 | C.T.T.C<br>ARMOURY<br>STORE  | C.T.C.T<br>LOJA DE<br>ARSENAL
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain5.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain5.bmp)
+| cstrain6 | C.T.T.C<br>BLAST PIT | C.T.C.T<br>POÇO<br>EXPLOSIVO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain6.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain6.bmp)
+| cstrain7 | C.T.T.C<br>ZONE 4 | C.T.C.T<br>ZONA 4
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain7.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain7.bmp)
+| cstrain10 | EXPLOSIVES | EXPLOSIVOS
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/cstrain10.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/cstrain10.bmp)
+| doorno1 | C.T.T.C 1 | C.T.C.T 1
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/doorno1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/doorno1.bmp)
+| doorno2 | C.T.T.C 2 | C.T.C.T 2
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/doorno2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/doorno2.bmp)
+| doorno3 | C.T.T.C 3 | C.T.C.T 3
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/doorno3.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/doorno3.bmp)
+| doorno4 | C.T.T.C 4 | C.T.C.T 4
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/doorno4.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/doorno4.bmp)
+| doorno5 | C.T.T.C 5 | C.T.C.T 5
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/doorno5.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/doorno5.bmp)
+| doorno6 | C.T.T.C 6 | C.T.C.T 6
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/doorno6.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/doorno6.bmp)
+| doorno7 | C.T.T.C 7 | C.T.C.T 7
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/doorno7.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/doorno7.bmp)
+| firrange | FIRING RANGE | CAMPO DE TIRO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/cstraining/firrange.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/cstraining/firrange.bmp)
+
+## de_airstrip.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| ikcrateg | A<br>PLANT HERE | A<br>PLANTE AQUI
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_airstrip/ikcrateg.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_airstrip/ikcrateg.bmp)
+| ikcrateh | B<br>PLANT HERE | B<br>PLANTE AQUI
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_airstrip/ikcrateh.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_airstrip/ikcrateh.bmp)
+| monket | "de_airship"<br>by narby | "de_airship"<br>por narby
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_airstrip/monket.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_airstrip/monket.bmp)
+| monket | de_airship<br>by narby<br>art by iikka keranen<br>models by pickitup of dod fame!<br>special thanks to Erik Johnson<br>Eric Smith, Frank Nuccio, rizzuh,<br>puffycloud (monkey art specialist)<br>and digipal Luftwaffle. | de_airship<br>por narby<br>arte por iikka keranen<br>modelos por pickitup de dod fame!<br> agradecimentos especiais para Erik Johnson<br>Eric Smith, Frank Nuccio, rizzuh,<br>puffycloud (especialista na arte de macacos)<br>e digipal Luftwaffle.
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_airstrip/monket2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_airstrip/monket2.bmp)
+
+## de_aztec.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| ikcrateg | Map by Barney. Textures by the talented<br>Macman<br>"Don't ask me I'm crazy" | Mapa por Barney. Texturas pelo talentoso<br>Macman<br>"Não me pergunte se eu sou louco"
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_aztec/MADE_BY_ME.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_aztec/MADE_BY_ME.bmp)
+| ikcrateg | Special Thanks to:<br>Keiron Gillen, Matt Pierce, Trevor Witt and Kate Little of PC Gamer<br>Chris Mair at Bdog<br>Macman for fantastic textures even when<br>you have just worked at 14 hours day...<br>All the Mapcore Team<br>SITh "the server guy"<br>Limey, Geneticfreak and d0nk3y for<br>their constant help in map tests<br>Iggsta and Troi for 1337 tunes to map to...<br>Keffo, Cheet, and Dave "smarties" Johnson<br>for endless comedy<br>Autolycus for Worldcraft<br>Cyberex and the happyfunbears.com<br>server (216.254.88.199:27015) for a great<br>time during playtests | Agradecimentos Especiais para:<br>Keiron Gillen, Matt Pierce, Trevor Witt e a Kate Little da PC Gamer<br>Chris Mair da Bdog<br>Macman pelas texturas fantásticas, <br>mesmo quando você acaba de<br>trabalhar 14 horas por dia...<br>Toda a Equipe Mapcore<br>SITh "o cara do servidor"<br>Limey, Geneticfreak e d0nk3y pela ajuda<br>constante nos testes do mapa<br>Iggsta e Troi pelas 1337 músicas para mapear...<br>Keffo, Cheet, e Dave "espertinho" Johnson<br>pela comédia sem fim<br>Autolycus pelo Worldcraft<br>Cyberex e o servidor happyfunbears.com<br>(216.254.88.199:27015) por um ótimo<br>momento durante os testes de jogo
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_aztec/special_thanks.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_aztec/special_thanks.bmp)
+| ikcrateg | This map is dedicated<br>to all the loyal CSplayers and clans, to<br>the mappers and texture<br>artists, the great talent<br>at Valve software, all at<br>Barking Dog studios, the playtesters, Server<br>hosts, IRC ops,<br>Webmasters and<br>specially Cliffe and<br>Gooseman for making a<br>truly great game,<br>Thanks to you all. | Este mapa é dedicado<br>a todos os jogadores<br>e clãs leais de CS, aos<br>mapeadores e artistas<br>de texturas, ao grande<br>talento da Valve software,<br>a todos nos estúdios<br>Barking Dog, aos<br>testadores de jogos, hosts de<br>servidor, operadora de IRC,<br>webmasters e especialmente<br>Cliffe e Gooseman por fazerem<br>um jogo realmente ótimo.<br>Obrigado a todos vocês.
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_aztec/thanks.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_aztec/thanks.bmp)
+
+## de_piranesi.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| {pi_bannera | VILLA PIRANESI<br>ANCIENT SUNDIAL<br>BUILT FOR MAD EMPERIOR FRED | VILA PIRANESI<br>RELÓGIO DE SOL<br>CONSTRUÍDO PARA O<br>IMPERADOR LOUCO FRED
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/{pi_bannera.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/{pi_bannera.bmp)
+| {pi_bannerb | VILLA PIRANESI<br>GRAND ORRERY<br>CRIADO PELOS GNOMES OF ZURRITY | VILA PIRANESI<br>GRANDE PLANETÁRIO<br>CRIADO PELOS GNOMOS DE ZURRITY
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/{pi_bannerb.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/{pi_bannerb.bmp)
+| {pi_bannerw | WELCOME TO<br>VILLA PIRANESI | BEM-VINDO A<br>VILA PIRANESI
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/{pi_bannerw.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/{pi_bannerw.bmp)
+| pi_sign01 | TICKET<br>OFFICE<br>GUIDED<br>TOURS | BILHETERIA<br>VISITAS<br>GUIADAS
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/pi_sign01.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/pi_sign01.bmp)
+| pi_sign02 | P | E
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/pi_sign02.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/pi_sign02.bmp)
+| pi_sign03 | TICKET<br>OFFICE | BILHETERIA
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/pi_sign03.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/pi_sign03.bmp)
+| pi_sign04 | VILLA PIRANESI<br>MUSEUM HOURS<br>Weekdays<br>Saturdays<br>Sundays<br>Guided tours every hour<br>Tickets:<br>Adult €10 Child €5 | VILA PIRANESI<br>HÓRARIO DO MUSEU<br>Dias da Semana<br>Sábados<br>Domingo<br>Visitas guiadas por hora<br>Ingressos:<br>Adulto €10 Criança €5
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/pi_sign04.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/pi_sign04.bmp)
+| pi_signexa | Art and Architecture<br>G B PIRANESI<br>The man who ressurected<br>the glory of ancient Roma | Arte e Arquitetura<br>G B PIRANESI<br>o homem que ressucitou<br>a glória da antiga Roma
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/pi_signexa.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/pi_signexa.bmp)
+| pi_signexb | Life in Europe in the<br>18TH CENTURY<br>the use of lathe became very popular<br>during this time period, but due to our<br>r_speeds limits, the furniture is square | Lida na Europa<br>SÉCULO 18<br>O uso do termo tornou-se muito<br>popular nesse período, mas devido<br>aos nossos limites de r_speeds,<br>os móveis são quadrados
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/pi_signexb.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/pi_signexb.bmp)
+| pi_signexb | EMPERIOR FRED'S<br>ANCIENT SUNDIAL | ACENTTI DO IMPERADOR<br>FRED SUNDIAL
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/pi_signexc.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/pi_signexc.bmp)
+| pi_signexd | THE GRAND ORRERY | O GRANDE PLANETÁRIO
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_piranesi/pi_signexd.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_piranesi/pi_signexd.bmp)
+
+## de_storm.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| CRED | Brought to you by:<br>Daank<br>Also know as:<br>FLiPMoDEDaank<br>MS-DOS\Virus | Trazido a você por:<br>Daank<br>Também conhecido como:<br>FLiPMoDEDaank<br>MS-DOS\Virus
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_storm/CRED.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_storm/CRED.bmp)
+| CRED1 | Sound: zeus<br>Textures:<br>Fingers<br>j0eSm0e<br>MattC | Sons: zeus<br>Texturas:<br>Fingers<br>j0eSm0e<br>MattC
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_storm/CRED1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_storm/CRED1.bmp)
+| RIP | R.I.P<br>Daank<br>--------------<br>Don't run<br>You'll just<br>die therd | R.I.P<br>Daank<br>----------------<br>Não corra<br>Você só vai<br>morrer catuado
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_storm/RIP.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_storm/RIP.bmp)
+
+## de_vertigo.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| forum_sig | Step into my worlds | Entre em meus mundos
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_vertigo/forum_sig.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_vertigo/forum_sig.bmp)
+| vert_tag | de_vertigo<br>Map by Barney<br>Custom textures by Telmets | de_vertigo<br>Mapa por Barney<br>Texturas customizadas<br>por Telmets
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/de_vertigo/vert_tag.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/de_vertigo/vert_tag.bmp)
+
+## decals.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| forum_sig | hostage rescure point | ponto de resgate de reféns
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/decals/{hrpoint.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/decals/{hrpoint.bmp)
+
+## itsitaly.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| bigCrate2 | Fragile | Frágil
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/itsitaly/bigCrate2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/itsitaly/bigCrate2.bmp)
+
+## prodigy.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| crate-thanks1 | Thanks to: | Obrigado a:
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/prodigy/crate-thanks1.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/prodigy/crate-thanks1.bmp)
+| crate-thanks1 | Made by: | Feito por:
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/prodigy/crate-thanks2.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/prodigy/crate-thanks2.bmp)
+
+## torntextures.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| tk_tornmap | DE_TORN MADCROOS & CRINITY | DE_TORN MADCROSS & CRINITY
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/torntextures/tk_tornmap.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/torntextures/tk_tornmap.bmp)
+
+## tswad.wad
+| Texture | Original | Translation | Details |
+| ------- | -------- | -------- | -------- |
+| TSMACMAN | map and textures by:<br>MacMan | mapa e texturas por:<br>MacMan
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/tswad/TSMACMAN.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/tswad/TSMACMAN.bmp)
+| TSNOSWIM | ATTENTION<br>SWIN AT YOUR<br>OWN RISK<br>NOT PATROLLED<br>BY LIFEGUARDS | ATENÇÃO<br>NADAR POR SUA<br>CONTA E RISCO SEM<br>PATRULHAMENTO<br>DE SALVA-VIDAS
+| | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/Original/wad/tswad/TSNOSWIM.bmp) | ![](https://raw.githubusercontent.com/source-br/Community-Translations-for-Counter-Strike/refs/heads/main/PT-BR/Translation/wad/tswad/TSNOSWIM.bmp)
+</details>
+</details>
+
+<details>
   <summary><h2>Team Fortress Classic</h2></summary>
 
 <details>
