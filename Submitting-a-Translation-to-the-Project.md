@@ -4,7 +4,7 @@ Commits must **always be in English**.
 
 For translations, specify the game, language, and what was changed:
 ```
-[HL] PT-BR: 2 translated, 1 fixed, 4 improved
+[valve] PT-BR: 2 translated, 1 fixed, 4 improved
 ```
 
 For documentation:
