@@ -2,9 +2,9 @@ When contributing a new language, make a **fork** of the repository, test your t
 ### Commit Standard
 Commits must **always be in English**.
 
-For translations, indicate the language and what was changed:
+For translations, specify the game, language, and what was changed:
 ```
-PT-BR: 2 translated, 1 fixed, 4 improved
+[HL] PT-BR: 2 translated, 1 fixed, 4 improved
 ```
 
 For documentation:
