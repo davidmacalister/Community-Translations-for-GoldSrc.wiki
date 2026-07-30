@@ -19,30 +19,13 @@ git clone https://github.com/source-br/Community-Translations-for-GoldSrc.git
 <img src="https://raw.githubusercontent.com/source-br/Community-Translations-for-GoldSrc/refs/heads/main/Docs/img/Cmd0.png">
 </details>
 
-The repository stores the projects in submodules. To download all submodules, use the command below (inside the repository folder):
+##
 
-> [!NOTE]
-> The Half-Life submodule is necessary for any project you want to translate, as its contents are used in all GoldSrc games.
+### General Project Information
 
-```
-git submodule update --init --recursive
-```
-<details>
-  <summary><h4>Image</h4></summary>
-
-![](https://raw.githubusercontent.com/source-br/Community-Translations-for-GoldSrc/refs/heads/main/Docs/img/Cmd1.png)
-</details>
-
-To download a specific submodule, use the command below (inside the repository folder):
-
-```
-git submodule update --init "submodule name"
-```
-
-for example `valve`:
 
 <details>
-  <summary><h4>Which submodule belongs to which project?</h4></summary>
+  <summary><h4>Which folder belongs to which game?</h4></summary>
 
 | Folder | Project | 
 | ----- | ---- |
@@ -58,16 +41,6 @@ for example `valve`:
 | `valve` | Community Translations for Half-Life |
 
 </details>
-
-```
-git submodule update --init valve
-```
-
-Now that you have the repository and the submodule for the game project you wish to translate.
-
-##
-
-### General Project Information
 
 <details>
   <summary><b>Half-Life</b></summary>
