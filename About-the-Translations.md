@@ -13,10 +13,10 @@ The Portuguese translation comes from the union between Source BR and Mesa Preta
 
 ## Images
 <div align="center">
-  <img src="https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life/refs/heads/main/Docs/img/PT-BR/1.png" width="45%">
-  <img src="https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life/refs/heads/main/Docs/img/PT-BR/2.jpg" width="45%">
-  <img src="https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life/refs/heads/main/Docs/img/PT-BR/3.jpg" width="45%">
-  <img src="https://raw.githubusercontent.com/source-br/Community-Translations-for-Half-Life/refs/heads/main/Docs/img/PT-BR/4.jpg" width="45%">
+  <img src="https://raw.githubusercontent.com/davidmacalister/Community-Translations-for-Half-Life/refs/heads/main/Docs/img/PT-BR/1.png" width="45%">
+  <img src="https://raw.githubusercontent.com/davidmacalister/Community-Translations-for-Half-Life/refs/heads/main/Docs/img/PT-BR/2.jpg" width="45%">
+  <img src="https://raw.githubusercontent.com/davidmacalister/Community-Translations-for-Half-Life/refs/heads/main/Docs/img/PT-BR/3.jpg" width="45%">
+  <img src="https://raw.githubusercontent.com/davidmacalister/Community-Translations-for-Half-Life/refs/heads/main/Docs/img/PT-BR/4.jpg" width="45%">
 </div>
 
 ## Credits
